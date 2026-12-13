@@ -278,6 +278,11 @@ body {
 		background-color: #8F8F8F;	
 		}
 
+		#two .features article a.image,
+		#five .feature-icons a.image.avatar {
+			-webkit-tap-highlight-color: transparent;
+		}
+
 		.features article .image {
 			display: inline-block;
 			padding-right: 2.5em;
@@ -289,6 +294,7 @@ body {
 				display: block;
 				margin-left: auto;
 				width: 45%;
+				height: auto;
 				border-radius: 50%;
 			}
 
